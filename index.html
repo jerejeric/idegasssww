@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aleksin sajt</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background: linear-gradient(to bottom, #556b2f, #2f4f2f);
+color:white;
+padding:30px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+.hero{
+text-align:center;
+margin-top:40px;
+}
+
+.hero h1{
+font-size:75px;
+color:#4fc3ff;
+font-weight:bold;
+}
+
+.hero p{
+font-size:30px;
+margin-top:20px;
+color:#ededed;
+}
+
+.profile-img{
+width:50%;
+max-width:500px;
+border-radius:30px;
+border:5px solid #4fc3ff;
+margin-top:50px;
+box-shadow:0 0 25px #4fc3ff;
+}
+
+.about{
+margin-top:60px;
+}
+
+.about h2{
+font-size:60px;
+color:#4fc3ff;
+margin-bottom:30px;
+}
+
+.about p{
+font-size:28px;
+line-height:1.8;
+color:#f0f0f0;
+}
+
+.buttons{
+display:flex;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+button{
+background:#4fc3ff;
+border:none;
+padding:20px 40px;
+border-radius:20px;
+color:white;
+font-size:28px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.contact-box{
+display:none;
+margin-top:40px;
+background:#314d24;
+padding:35px;
+border-radius:30px;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.contact-box h3{
+font-size:45px;
+margin-bottom:25px;
+}
+
+.contact-box p{
+font-size:28px;
+line-height:2;
+}
+
+.table-box{
+display:none;
+margin-top:40px;
+background:#314d24;
+padding:35px;
+border-radius:30px;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.table-box h3{
+font-size:45px;
+margin-bottom:30px;
+color:#4fc3ff;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+td{
+border:2px solid #4fc3ff;
+padding:20px;
+font-size:26px;
+}
+
+td:first-child{
+font-weight:bold;
+color:#4fc3ff;
+}
+
+footer{
+text-align:center;
+margin-top:70px;
+color:#d0d0d0;
+font-size:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:22px;
+}
+
+.about h2{
+font-size:45px;
+}
+
+.about p,
+.contact-box p,
+td{
+font-size:22px;
+}
+
+button{
+width:100%;
+font-size:24px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+<h1>
+Aleksa<br>Savic
+</h1>
+
+<p>
+Future Rapper x Best of the best x 1 of 1
+</p>
+
+<!-- STAVI OVDE SVOJU SLIKU -->
+<img src="kanye.jpg" class="profile-img">
+
+</div>
+
+<div class="about">
+
+<h2>O meni</h2>
+
+<p>
+Zovem se Aleksa Savic, imam 17 godina i učenik sam gimnazije.
+Veliki sam ljubitelj muzike i sporta.
+Moj cilj je da jednog dana postanem uspešan muzicki producent i reper.
+</p>
+
+<div class="buttons">
+
+<button onclick="showContact()">
+Kontakt
+</button>
+
+<button onclick="showTraits()">
+Moje osobine
+</button>
+
+</div>
+
+<!-- KONTAKT -->
+
+<div class="contact-box" id="contact">
+
+<h3>Kontakt informacije</h3>
+
+<p>📧 Email: aki123@gmail.com</p>
+<p>📱 Telefon: +381 64 123 4567</p>
+<p>📍 Srbija</p>
+<p>📸 Instagram: @aleksaa</p>
+
+</div>
+
+<!-- TABELA -->
+
+<div class="table-box" id="traits">
+
+<h3>Moje osobine</h3>
+
+<table>
+
+<tr>
+<td>Visina</td>
+<td>180 cm</td>
+</tr>
+
+<tr>
+<td>boja kose</td>
+<td>plavo-braon</td>
+</tr>
+
+<tr>
+<td>Mane</td>
+<td>/</td>
+</tr>
+
+<tr>
+<td>Prednost</td>
+<td>sve</td>
+</tr>
+
+
+
+</table>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Aleksa Savic | All Rights Reserved
+</footer>
+
+</div>
+
+<script>
+
+function showContact(){
+
+let contact = document.getElementById("contact");
+
+if(contact.style.display === "block"){
+contact.style.display = "none";
+}else{
+contact.style.display = "block";
+}
+}
+
+function showTraits(){
+
+let traits = document.getElementById("traits");
+
+if(traits.style.display === "block"){
+traits.style.display = "none";
+}else{
+traits.style.display = "block";
+}
+}
+
+</script>
+
+</body>
+</html>
